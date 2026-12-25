@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node src/server.js",
-    "import:catalog": "node scripts/import-tmdb-catalog.js"
+    "import:catalog": "node scripts/import-tmdb-catalog.js",
+    "test": "node --test"
   },
   "dependencies": {
     "stremio-addon-sdk": "^1.6.10"
