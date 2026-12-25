@@ -17,6 +17,10 @@ A Stremio add-on for discovering Arabic-language movies and series.
 
 The importer preserves manually curated entries and writes TMDB entries separately. It does not download, scrape, or extract video files or stream URLs.
 
+## Multi-source roadmap
+- The planned provider architecture, source-verification rules, and rollout phases are documented in `docs/MULTI_SOURCE_ARCHITECTURE.md`.
+- Providers are kept separate from catalog metadata; only verified YouTube IDs or authorized direct HTTPS media URLs may be returned as playable streams.
+
 ## Playback
 - YouTube video IDs can be used with Stremio's built-in YouTube playback support where the video is available.
 - Direct HLS/DASH sources must be explicitly authorized and validated before being added.
