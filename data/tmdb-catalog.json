@@ -2736,7 +2736,9 @@
         "thumbnail": "",
         "overview": "",
         "released": "1987-10-18",
-        "sourceStatus": "metadata-only"
+        "sourceStatus": "playable-source-verified",
+        "youtubeId": "nmeq5l7OvJ8",
+        "sourceName": "Maspero Drama"
       },
       {
         "id": "arabicflix:tmdb:tv:52560:s1e2",
@@ -31188,7 +31190,9 @@
         "thumbnail": "",
         "overview": "",
         "released": "1997-12-30",
-        "sourceStatus": "metadata-only"
+        "sourceStatus": "playable-source-verified",
+        "youtubeId": "UJPekOU7nJs",
+        "sourceName": "Maspero Drama"
       },
       {
         "id": "arabicflix:tmdb:tv:52599:s1e2",
@@ -42117,7 +42121,9 @@
         "thumbnail": "",
         "overview": "",
         "released": "2001-11-15",
-        "sourceStatus": "metadata-only"
+        "sourceStatus": "playable-source-verified",
+        "youtubeId": "t8Dk26img5U",
+        "sourceName": "Maspero Drama"
       },
       {
         "id": "arabicflix:tmdb:tv:52716:s1e2",
