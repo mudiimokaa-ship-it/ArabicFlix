@@ -1,5 +1,10 @@
-import { addonBuilder, serveHTTP } from "stremio-addon-sdk";
+import { createRequire } from "node:module";
 import { getCatalog, getMeta } from "./catalog.js";
+
+// stremio-addon-sdk is CommonJS; load it through Node's CommonJS bridge
+// to avoid ESM named-export interop errors on Render.
+const require = createRequire(import.meta.url);
+const { addonBuilder, serveHTTP } = require("stremio-addon-sdk");
 
 const manifest = {
   id: "org.arabicflix.catalog",
