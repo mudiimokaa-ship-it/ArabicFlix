@@ -76,3 +76,19 @@ Search references used: turn576567search0, turn576567search1, turn576567search4,
 ## First concrete lead
 
 Arabeem's homepage currently features Yawmiyat Wanees and links to a Dailymotion player. This is a promising non-Maspero lead, but the exact episode-to-video mapping still needs inspection and testing before adding it to the live catalog.
+
+
+## Additional discoveries — 2026-12-25 (catalog pass 2)
+
+| ArabicFlix title | Source | What was verified | Integration status |
+|---|---|---|---|
+| اللعبة — S1 | Shahid https://shahid.mbc.net/ar/series/%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-1/season-392306-392307 | Official season page lists 30 episodes with runtimes; page snapshot labels one episode free. | Official provider deep link only; no direct Stremio media URL verified. |
+| اللعبة — S4 | Shahid https://shahid.mbc.net/ar/series/%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9%3A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-4/season-392306-977532 | Official page lists 30 episodes with runtimes; one episode labelled free in snapshot. | Official provider deep link only. |
+| اللعبة — S5 | Shahid https://shahid.mbc.net/ar/series/Al-Le%27ba/series-392306 | Official page lists 30 episodes with runtimes; one episode labelled free in snapshot. | Official provider deep link only. |
+| المداح | MBC مصر verified YouTube https://www.youtube.com/watch?v=aTVA1BYg_a4 | Video is explicitly titled episode 1 of «المداح: أسطورة العودة» (season 4) and is published by verified MBC مصر channel. | Strong official candidate, but the current ArabicFlix metadata record must be matched to this season/episode before adding a stream. |
+| البيت الكبير — S1 | EMPCTV / مدينة الإنتاج الإعلامي Dailymotion playlist https://www.dailymotion.com/playlist/x7hmel | Playlist identifies the series and shows full-length entries; episode 1 runtime 35:31 and episode 2 runtime 40:54 in the preview. | Discovery lead only; Dailymotion playback is not implemented in Stremio. |
+| نصيبي وقسمتك — S1 | Alhayah Series TV YouTube https://www.youtube.com/watch?v=xYg8k8kYWZI | Video is titled episode 1, story «سبعة الصبح», and description identifies the official Alhayah Series TV channel; anthology format is described. | Candidate; verify channel status and exact episode mapping against the catalog before ingestion. |
+
+No direct in-app streams were added in this pass: Shahid pages are provider pages, Dailymotion playlist pages are not direct media URLs, and the YouTube candidates need exact season/episode matching against the current catalog first.
+
+Search references: turn220493search0, turn220493search9, turn220493search10, turn220493search12, turn220493youtube108, turn220493youtube109.
