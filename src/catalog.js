@@ -8,19 +8,47 @@ export function getCatalog(type, catalogId) {
 
 export function getMeta(type, id) {
   const item = catalog.find(entry => entry.type === type && entry.id === id);
-  return item ? { ...toMetaPreview(item), posterShape: "poster" } : null;
+  if (!item) return null;
+
+  const meta = {
+    ...toMetaPreview(item),
+    posterShape: "poster"
+  };
+
+  if (item.type === "series") {
+    meta.videos = (item.videos || []).map(({ id, title, season, episode, thumbnail }) => ({
+      id, title, season, episode, thumbnail
+    }));
+  }
+
+  return meta;
 }
 
 export function getStreams(type, id) {
-  const item = catalog.find(entry => entry.type === type && entry.id === id);
-  if (!item || item.type !== type || !item.youtubeId) return [];
-  // ytId uses Stremio's built-in YouTube playback integration.
-  // Only add IDs from channels/videos whose rights and official status are verified.
-  return [{
-    ytId: item.youtubeId,
-    name: "Official YouTube source",
-    description: "Playback through the official YouTube player"
-  }];
+  if (type === "movie") {
+    const movie = catalog.find(item => item.type === "movie" && item.id === id);
+    if (!movie?.youtubeId) return [];
+    return [{
+      ytId: movie.youtubeId,
+      name: "YouTube",
+      description: movie.sourceName || "Official YouTube source"
+    }];
+  }
+
+  if (type === "series") {
+    for (const series of catalog.filter(item => item.type === "series")) {
+      const episode = (series.videos || []).find(video => video.id === id);
+      if (episode?.youtubeId) {
+        return [{
+          ytId: episode.youtubeId,
+          name: "YouTube",
+          description: episode.sourceName || "Official YouTube source"
+        }];
+      }
+    }
+  }
+
+  return [];
 }
 
 function toMetaPreview(item) {
