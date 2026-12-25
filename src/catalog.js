@@ -1,4 +1,7 @@
-import baseCatalog from "../data/catalog.json" with { type: "json" };\nimport tmdbCatalog from "../data/tmdb-catalog.json" with { type: "json" };\n\nconst catalog = [...baseCatalog, ...tmdbCatalog];
+import baseCatalog from "../data/catalog.json" with { type: "json" };
+import tmdbCatalog from "../data/tmdb-catalog.json" with { type: "json" };
+
+const catalog = [...baseCatalog, ...tmdbCatalog];
 
 export function getCatalog(type, catalogId) {
   const expected = type === "movie" ? "arabicflix-movies" : "arabicflix-series";
