@@ -1,11 +1,23 @@
 [
   {
-    "id": "arabicflix:sample-movie",
-    "type": "movie",
-    "name": "ArabicFlix Catalog Preview",
-    "description": "Placeholder only. Replace with titles and metadata you are authorized to distribute.",
-    "releaseInfo": "2026",
-    "genres": ["Arabic"],
-    "poster": "https://placehold.co/300x450?text=ArabicFlix"
+    "id": "arabicflix:alf-leila-w-leila",
+    "type": "series",
+    "name": "ألف ليلة وليلة",
+    "description": "مسلسل من أرشيف التلفزيون المصري. أضيفت الحلقة الأولى المتاحة على قناة ماسبيرو زمان الرسمية. بطولة آثار الحكيم وفاروق الفيشاوي.",
+    "releaseInfo": "1980s",
+    "genres": ["دراما", "فانتازيا", "تراث مصري"],
+    "poster": "https://placehold.co/300x450/18243a/ffffff?text=Alf+Leila",
+    "videos": [
+      {
+        "id": "arabicflix:alf-leila-w-leila:1:1",
+        "title": "الحلقة 1",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://i.ytimg.com/vi/ibKdxlurFhg/hqdefault.jpg",
+        "youtubeId": "ibKdxlurFhg",
+        "sourceName": "ماسبيرو زمان – القناة الرسمية",
+        "sourceUrl": "https://www.youtube.com/watch?v=ibKdxlurFhg"
+      }
+    ]
   }
 ]
