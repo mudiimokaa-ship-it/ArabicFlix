@@ -1,19 +1,26 @@
 # ArabicFlix
 
-A Stremio add-on for discovering Arabic-language movies and series from official sources.
+A Stremio add-on for discovering Arabic-language movies and series.
 
-## Current capabilities
-- Arabic movies and series catalogs.
-- Series metadata with episode lists.
-- YouTube playback through Stremio's built-in YouTube player using video IDs.
-- No scraped media URLs, torrents, DRM bypass, or unauthorized stream links.
+## Catalog
+- Curated entries live in `data/catalog.json`.
+- Bulk-imported Egyptian Arabic movie and series metadata lives in `data/tmdb-catalog.json`.
+- Series metadata includes all available seasons and episodes returned by TMDB.
+- Imported metadata is not a video stream. A playable source must be added separately and verified.
 
-## Current verified catalog
-- **ألف ليلة وليلة** — episode 1 is listed from the Maspero Zaman YouTube channel, presented by Egypt's National Media Authority.
-- Only the episode currently listed is available in the add-on. More episodes will be added after source verification.
+## Bulk metadata import
+1. Create a TMDB API key.
+2. Set `TMDB_API_KEY` in the environment.
+3. Run `npm run import:catalog`.
+4. The importer discovers Egyptian productions with Arabic as the original language, imports two discovery pages of movies and series, and retrieves season/episode metadata.
+5. Review the generated catalog before deployment.
 
-## Content policy
-A source must be an official rights-holder or explicitly authorized publisher. Public availability alone is not proof of distribution rights. Playback uses YouTube's own player; no video files are copied or rehosted by ArabicFlix.
+The importer preserves manually curated entries and writes TMDB entries separately. It does not download, scrape, or extract video files or stream URLs.
+
+## Playback
+- YouTube video IDs can be used with Stremio's built-in YouTube playback support where the video is available.
+- Direct HLS/DASH sources must be explicitly authorized and validated before being added.
+- Metadata-only entries may appear in the catalog without a playable stream until a source is configured.
 
 ## Deployment
 - Node.js 20+
