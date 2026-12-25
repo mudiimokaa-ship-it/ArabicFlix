@@ -1,0 +1,10 @@
+{
+  "name": "arabicflix-stremio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic-language catalog add-on for Stremio using authorized sources only",
+  "type": "module",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": { "stremio-addon-sdk": "^1.6.10" },
+  "engines": { "node": ">=20" }
+}
