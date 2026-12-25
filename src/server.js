@@ -6,7 +6,7 @@ const { addonBuilder, serveHTTP } = require("stremio-addon-sdk");
 
 const manifest = {
   id: "org.arabicflix.catalog",
-  version: "1.1.0",
+  version: "1.1.1",
   name: "ArabicFlix",
   description: "Discover Arabic movies and series from authorized sources.",
   resources: ["catalog", "meta", "stream"],
@@ -19,9 +19,20 @@ const manifest = {
 };
 
 const builder = new addonBuilder(manifest);
-builder.defineCatalogHandler(({ type, id }) => ({ metas: getCatalog(type, id) }));
-builder.defineMetaHandler(({ type, id }) => ({ meta: getMeta(type, id) }));
-builder.defineStreamHandler(({ type, id }) => ({ streams: getStreams(type, id) }));
+
+// The SDK resource handlers are asynchronous. Always return Promises,
+// including for local JSON-backed catalog responses.
+builder.defineCatalogHandler(async ({ type, id }) => {
+  return { metas: getCatalog(type, id) };
+});
+
+builder.defineMetaHandler(async ({ type, id }) => {
+  return { meta: getMeta(type, id) };
+});
+
+builder.defineStreamHandler(async ({ type, id }) => {
+  return { streams: getStreams(type, id) };
+});
 
 const port = Number(process.env.PORT || 7000);
 serveHTTP(builder.getInterface(), { port });
