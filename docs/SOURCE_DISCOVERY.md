@@ -1,6 +1,6 @@
 # ArabicFlix — Source Discovery Registry
 
-Updated: 2026-12-25
+Updated: 2026-12-25 — expanded playlist research
 
 This registry separates metadata/discovery sources from playable video providers. A title appearing in a catalog is not proof that a playable episode is available.
 
@@ -20,6 +20,25 @@ This registry separates metadata/discovery sources from playable video providers
 | UVO TV Arab World | https://uvotv.com/arabworld | Live Arabic TV channels; some channels may show films. | Live-channel discovery, not episode mapping. |
 | Rotana Studios | https://www.rotanastudios.com/en/library | Large Arabic film library; site promotes a 2,000+ title collection. | Find official title pages, trailers and distribution destinations. |
 | elCinema | https://elcinema.com/ | Arabic film/TV database with titles, cast, crew, synopses and related videos. | Metadata matching and alias resolution, not assumed video hosting. |
+
+
+## Verified playlist leads found in the latest pass
+
+These are concrete episode-playlist pages, not yet integrated as playable Stremio streams. Playlist presence does not guarantee every episode remains available in Egypt.
+
+| Existing ArabicFlix title | Provider/channel shown | Playlist | Observed coverage |
+|---|---|---|---|
+| الكبير أوي — S1 | TeN TV / Melody Drama | https://www.dailymotion.com/playlist/x7u4lh and https://www.dailymotion.com/playlist/x6brwv | Season 1 episodes and Season 2 episodes are listed as full episodes. |
+| الكبير أوي — S2 | Melody Drama | https://www.dailymotion.com/playlist/x6brwx | Season 2 full-episode playlist. |
+| راجل وست ستات — S1 | EMPCTV — مدينة الإنتاج الإعلامي | https://www.dailymotion.com/playlist/x7ewe8 | Episodes 1–4 explicitly listed; playlist needs full pagination review. |
+| ساكن قصادي | صوت القاهرة — قناة الدراما | https://www.dailymotion.com/playlist/x3juh2 | Episodes 1, 2, 3, 4, 6, 8, 10, 12, 14, 16 surfaced in the playlist preview. |
+| سابع جار | The Producers Films | https://www.dailymotion.com/playlist/x7dnst and https://www.dailymotion.com/playlist/x6vtu1 | Playlist previews include episodes through 67; episode-by-episode reconciliation still needed. |
+| يوميات زوجة مفروسة أوي — S2 | TeN TV | https://www.dailymotion.com/playlist/x77qee | Season 2 episodes, including episode 29, surfaced. |
+| يوميات ونيس — S4 | Arabeem TV | https://www.dailymotion.com/playlist/x7fdd2 | 32 full-episode entries; exact Dailymotion video IDs were mapped to season 4 episodes 1–32 in data/tmdb-catalog.json. |
+
+## Stremio playback constraint for Dailymotion
+
+The Stremio SDK accepts url only for direct media URLs, ytId for its built-in YouTube playback, or externalUrl to open a webpage in a browser. A Dailymotion watch-page URL is not a direct media URL. Dailymotion's current embed flow requires a valid Player ID. Therefore these Dailymotion IDs are recorded as verified page references, not falsely advertised as in-app playable streams. A supported player/authorization integration must be tested before marking them playable.
 
 ## Additional official channel leads
 
