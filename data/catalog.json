@@ -3,19 +3,18 @@
     "id": "arabicflix:alf-leila-w-leila",
     "type": "series",
     "name": "ألف ليلة وليلة",
-    "description": "مسلسل من أرشيف التلفزيون المصري. أضيفت الحلقة الأولى المنشورة على قناة ماسبيرو زمان الرسمية. بطولة آثار الحكيم وفاروق الفيشاوي.",
+    "description": "مسلسل من أرشيف التلفزيون المصري. الحلقة الأولى مدرجة من مصدر YouTube المشار إليه.",
     "genres": ["دراما", "فانتازيا", "تراث مصري"],
     "poster": "https://placehold.co/300x450/18243a/ffffff?text=Alf+Leila",
     "videos": [
       {
-        "id": "arabicflix:alf-leila-w-leila:1:1",
+        "id": "arabicflix-alf-leila-s1e1",
         "title": "الحلقة 1",
         "season": 1,
         "episode": 1,
         "thumbnail": "https://i.ytimg.com/vi/ibKdxlurFhg/hqdefault.jpg",
         "youtubeId": "ibKdxlurFhg",
-        "sourceName": "ماسبيرو زمان – القناة الرسمية",
-        "sourceUrl": "https://www.youtube.com/watch?v=ibKdxlurFhg"
+        "sourceName": "YouTube"
       }
     ]
   }
