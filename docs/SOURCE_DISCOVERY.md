@@ -40,6 +40,21 @@ These are concrete episode-playlist pages, not yet integrated as playable Stremi
 
 The Stremio SDK accepts url only for direct media URLs, ytId for its built-in YouTube playback, or externalUrl to open a webpage in a browser. A Dailymotion watch-page URL is not a direct media URL. Dailymotion's current embed flow requires a valid Player ID. Therefore these Dailymotion IDs are recorded as verified page references, not falsely advertised as in-app playable streams. A supported player/authorization integration must be tested before marking them playable.
 
+
+## Additional discoveries — 2026-12-25
+
+| ArabicFlix title | Source | What was verified | Integration status |
+|---|---|---|---|
+| الجماعة | Dailymotion playlist https://www.dailymotion.com/playlist/x713i1 | Search preview lists full episodes 1–27, with runtimes around 38–47 minutes. A separate episode-1 page is https://www.dailymotion.com/video/x7zh8qb. | Discovery lead only; do not ingest as a playable source until provider/player suitability is established. |
+| كلبش | TeN TV Dailymotion page https://www.dailymotion.com/video/x73egg1 | TeN TV description links to the full episode 26 on YouTube (`WiVxw2PlBNQ`) and to a full-episodes collection. | YouTube ID is a candidate; verify title/channel/video availability before mapping it to the correct season and episode. |
+| هبة رجل الغراب | Shahid VIP Dailymotion profile https://www.dailymotion.com/user/MBCShahid | Search preview lists multiple full-length season-2 episodes (including episodes 1–29) and an episode 40 listing. | Discovery lead; confirm each episode and exact season before mapping. |
+| رمضان كريم — S1 | Shahid https://shahid.mbc.net/ar/series/Ramadan-Kareem/season-2136833527-2148062527 | Shahid page lists 30 episodes and labels one episode free in the current page snapshot. Apple TV Egypt also lists the season and episode metadata. | Official availability/deep-link lead; playback remains on provider platform, not a direct Stremio stream. |
+| رمضان كريم — S2 | Shahid https://shahid.mbc.net/ar/series/Ramadan-Kareem/series-2136833527 | Shahid page lists 30 episodes and one free episode in the current page snapshot. | Official availability/deep-link lead; playback remains on provider platform. |
+| العراف | Dailymotion playlist https://www.dailymotion.com/playlist/xd5iq6 | Playlist preview contains clips labelled parts 1–4, not verified full episodes. | Not accepted as episode source; retain only as a weak discovery lead. |
+| سلسال الدم | MBC مصر Dailymotion playlist https://www.dailymotion.com/playlist/x5u6d6 | Playlist preview contains short promotional clips (mostly under 3 minutes), not full episodes. | Not accepted as episode source. |
+
+Search references used: turn576567search0, turn576567search1, turn576567search4, turn576567search7, turn576567search10, turn576567search12, turn204138search0, turn204138search1, turn204138search8, turn204138search12.
+
 ## Additional official channel leads
 
 - Rotana Cinema: https://www.youtube.com/@rotanacinematv
