@@ -1,0 +1,11 @@
+[
+  {
+    "id": "arabicflix:sample-movie",
+    "type": "movie",
+    "name": "ArabicFlix Catalog Preview",
+    "description": "Placeholder only. Replace with titles and metadata you are authorized to distribute.",
+    "releaseInfo": "2026",
+    "genres": ["Arabic"],
+    "poster": "https://placehold.co/300x450?text=ArabicFlix"
+  }
+]
