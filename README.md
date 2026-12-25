@@ -26,6 +26,13 @@ The importer preserves manually curated entries and writes TMDB entries separate
 - Direct HLS/DASH sources must be explicitly authorized and validated before being added.
 - Metadata-only entries may appear in the catalog without a playable stream until a source is configured.
 
+## Direct media streams (restricted)
+- Direct MP4/HLS candidates are returned only when marked `authorized: true` and `verificationStatus: verified` in the curated catalog.
+- The destination hostname must also be listed in the server environment variable `DIRECT_STREAM_ALLOWED_HOSTS` as a comma-separated allowlist (for example, `media.example.org,cdn.example.org`).
+- Candidate records cannot grant themselves hostname permission; the allowlist is controlled by the deployment environment.
+- Watch pages, iframe pages, HTTP URLs, and non-MP4/HLS paths are rejected.
+- Do not add a provider host until its authorization and direct-media behavior have been reviewed.
+
 ## Deployment
 - Node.js 20+
 - Build: `npm install`
