@@ -92,3 +92,20 @@ Arabeem's homepage currently features Yawmiyat Wanees and links to a Dailymotion
 No direct in-app streams were added in this pass: Shahid pages are provider pages, Dailymotion playlist pages are not direct media URLs, and the YouTube candidates need exact season/episode matching against the current catalog first.
 
 Search references: turn220493search0, turn220493search9, turn220493search10, turn220493search12, turn220493youtube108, turn220493youtube109.
+
+
+## Additional discoveries — 2026-12-25 (catalog pass 3)
+
+| ArabicFlix title | Source | What was verified | Integration status |
+|---|---|---|---|
+| ساكن قصادي | صوت القاهرة — قناة الدراما, Dailymotion https://www.dailymotion.com/playlist/x3juh2 | Playlist preview shows numbered full-length episodes 1–16 (including alternating entries in the page snapshot), with runtimes generally 28–50 minutes. Episode 1 direct page: https://www.dailymotion.com/video/x2rgk2m. | Strong catalog lead from the production company's channel; Dailymotion playback is not yet supported in-app. |
+| عائلة الحاج متولي | Maspero Drama verified YouTube https://www.youtube.com/watch?v=t8Dk26img5U | Exact title identifies episode 01 of 34; publisher is the verified Maspero Drama channel. | Official YouTube mapping candidate. Existing catalog has this series; verify season/episode object and current video availability before changing the live record. |
+| عائلة الحاج متولي | WATCH IT https://www.watchit.com/watch/ar/series/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%AC-%D9%85%D8%AA%D9%88%D9%84%D9%8A/series-108 | Official platform page confirms the series, year 2001, one season, and cast; episode listing is linked from the page. | Provider deep link only; subscription platform, no direct Stremio stream verified. |
+| بوابة الحلواني | WATCH IT https://www.watchit.com/watch/ar/series/%D8%A8%D9%88%D8%A7%D8%A8%D9%87-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A7%D9%86%D9%8A--/series-346 | Official platform page confirms 1992 series, one season, historical/music-drama metadata and cast. | Provider deep link only; no direct Stremio stream verified. |
+| تامر وشوقية — S1 | Shahid https://shahid.mbc.net/ar/series/%D8%AA%D8%A7%D9%85%D8%B1-%D9%88%D8%B4%D9%88%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-1/season-1009741-1009743 | Official page lists 30 episodes with titles and runtimes; page says subscription required. | Provider deep link only. |
+| تامر وشوقية — S5 | Shahid https://shahid.mbc.net/ar/series/Tamer-Wa-Shawqiyya-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-5/season-1009741-1009750 | Official page lists 30 episodes with titles and runtimes; page says subscription required. | Provider deep link only. |
+| هوانم جاردن سيتي — S2 | Maspero / National Media Authority playlist https://www.youtube.com/playlist?list=PL9KkecclNUBTV7wu4vxdM8X0TPVyyFdWt | A recent episode-30-of-38 page explicitly links to this Maspero Drama playlist and identifies the National Media Authority archive. | Official playlist lead; reconcile exact playlist entries with catalog before mapping. |
+
+No new live stream records were added in this pass. Dailymotion pages are not direct media URLs; WATCH IT and Shahid remain provider pages; YouTube candidates require exact per-episode matching and playback verification.
+
+Search references: turn944896search0, turn944896search3, turn944896youtube96, turn944896search4, turn944896search7, turn944896search8, turn944896search13, turn944896search12.
